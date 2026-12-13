@@ -1,6 +1,6 @@
 cask "wefty" do
-  version "0.2.2-beta"
-  sha256 "6cafed17b884e65e8589738c80482ddf7f6d55525107a6beb72e6f127e9df25a"
+  version "0.3.0-beta"
+  sha256 "af485240542df8a5735a432fc481c62ff9f46fe9c3f46343fa4520f6cf563b14"
 
   url "https://github.com/CodeStrate/Wefty/releases/download/v#{version}/Wefty-#{version}-arm64.dmg"
   name "Wefty"
