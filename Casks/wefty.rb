@@ -5,7 +5,7 @@ cask "wefty" do
   url "https://github.com/CodeStrate/Wefty/releases/download/v#{version}/Wefty-#{version}-arm64.dmg"
   name "Wefty"
   desc "Library of coding agents' sessions and memories, with handoffs between agents"
-  homepage "https://codestrate.github.io/Wefty/"
+  homepage "https://codestrate.github.io/wefty-site/"
 
   # Keep the pre-release part ("-beta") so 0.2.2-beta isn't read as 0.2.2.
   livecheck do
